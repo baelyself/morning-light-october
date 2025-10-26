@@ -1,0 +1,77 @@
+/* --- พื้นฐานเว็บทั้งสามหน้า --- */
+body {
+  margin: 0;
+  font-family: "Noto Sans Thai","Arial",sans-serif;
+  background-color: #000;
+  color: #E0E0E0;
+  text-align: center;
+}
+
+a {
+  color: #E0E0E0;
+  text-decoration: none;
+}
+
+/* --- หน้าแรก --- */
+.portrait-links {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.portrait-links a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.portrait-links a img {
+  width: 200px;      /* รูปเล็กหน้าแรก */
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.portrait-links a img:hover {
+  transform: scale(1.05);
+}
+
+.portrait-links a span {
+  margin-top: 8px;
+  font-size: 1.1rem;
+}
+
+/* --- หน้าสัมภาษณ์ --- */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: left;
+}
+
+.hero-img {
+  width: 300px;        /* portrait ขนาดกลาง */
+  height: auto;
+  display: block;
+  margin: 0 auto 20px auto;
+  border-radius: 12px;
+}
+
+.article-header h1 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.byline {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #CFCFCF;
+}
+
+.audio-block {
+  text-align: center;
+  margin-bottom: 20px;
+}
